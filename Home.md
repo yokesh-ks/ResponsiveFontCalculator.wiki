@@ -1,4 +1,6 @@
-Welcome to the ResponsiveFontCalculator wiki!
+## Welcome to the ResponsiveFontCalculator wiki!
+
+![Responsive Font ](https://github.com/yokesh-ks/ResponsiveFontCalculator/raw/main/screenshot.png)
 
 ## About Clamp()
 
